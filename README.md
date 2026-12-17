@@ -1,4 +1,4 @@
-# 区域信用评级展业引擎
+# 信用评级区域展业分析平台
 
 > **Regional Credit Rating BD Platform** — 基于轻量湖仓架构的信评展业分析平台
 

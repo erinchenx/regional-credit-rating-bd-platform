@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-区域信评指标分析平台 v4.0  —  Streamlit Web App（dbt 分层重构版）
+信用评级区域展业分析平台  —  Streamlit Web App（dbt 分层重构版）
 运行：streamlit run main.py
 依赖：pip install streamlit pandas numpy openpyxl plotly xlsxwriter
 
@@ -125,7 +125,7 @@ PLOTLY_CFG = {
 # 页面配置 & 样式
 # ──────────────────────────────────────────────
 st.set_page_config(
-    page_title="区域信评分析平台",
+    page_title="信用评级区域展业分析平台",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -585,10 +585,10 @@ def build_html_report(case_disp, agency, province, city, lv, rt, fiscal_year, bo
     return f"""<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
 <title>{agency} — {province}发债案例报告</title>
 <style>*{{box-sizing:border-box;margin:0;padding:0}}body{{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:#f4f8f7;color:#1a3a3a;font-size:13px}}.header{{background:linear-gradient(90deg,#1a3a3a,#2d5a5e 55%,#4a7c7a);padding:24px 36px;color:#fff}}.header h1{{font-size:20px;font-weight:700}}.header p{{font-size:12px;color:rgba(255,255,255,.72);margin-top:5px}}.meta{{display:flex;gap:20px;flex-wrap:wrap;padding:14px 36px;background:#fff;border-bottom:1px solid #d1e0de;font-size:12px}}.meta-item{{color:#5e7e7c}}.meta-item b{{color:#1a3a3a}}.wrap{{padding:20px 36px 40px}}.table-title{{font-size:14px;font-weight:600;margin-bottom:10px;padding-bottom:6px;border-bottom:2px solid #1a3a3a}}table{{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;font-size:12px}}thead tr{{background:#1a3a3a;color:#fff}}th{{padding:9px 10px;text-align:left;font-weight:600;white-space:nowrap}}td{{padding:8px 10px;border-bottom:1px solid #edf2f2;white-space:nowrap}}tr.alt td{{background:#f7faf9}}tr:hover td{{background:#edf5f4}}.footer{{padding:14px 36px;font-size:11px;color:#9ab8b6;border-top:1px solid #d1e0de;text-align:right}}</style></head><body>
-<div class="header"><h1>{agency} — {province}发债案例报告</h1><p>区域信评展业引擎 · 数据仅供内部使用</p></div>
+<div class="header"><h1>{agency} — {province}发债案例报告</h1><p>信用评级区域展业分析平台 · 数据仅供内部使用</p></div>
 <div class="meta"><div class="meta-item">评级机构：<b>{agency}</b></div><div class="meta-item">展业省份：<b>{province}</b></div><div class="meta-item">财力数据年份：<b>{fiscal_year}年</b></div><div class="meta-item">债券数据版本：<b>WIND·截止{bond_due}</b></div><div class="meta-item">筛选条件：<b>{filter_str}</b></div><div class="meta-item">记录总数：<b>{len(case_disp)} 条</b></div></div>
 <div class="wrap"><div class="table-title">发债明细</div><table><thead><tr>{th_html}</tr></thead><tbody>{"".join(rows_html)}</tbody></table></div>
-<div class="footer">生成时间：导出自区域信评展业引擎 · 仅供内部使用，请勿对外传播</div></body></html>"""
+<div class="footer">生成时间：导出自「信用评级区域展业分析平台」 · 仅供内部使用，请勿对外传播</div></body></html>"""
 
 # ══════════════════════════════════════════════
 # DuckDB 查询工具函数
@@ -813,7 +813,7 @@ with st.sidebar:
 st.markdown("""
 <div class="top-bar">
   <div>
-    <div class="top-bar-title">区域信评展业引擎</div>
+    <div class="top-bar-title">信用评级区域展业分析平台</div>
     <div class="top-bar-sub">信评展业分析 · 评级机构格局 · 准入门槛模拟 · 展业帮手圈</div>
   </div>
   <span class="top-bar-tag">内部使用</span>

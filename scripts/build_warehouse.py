@@ -568,7 +568,7 @@ def activate_snapshot(snapshot_date: str) -> None:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="区域信评展业引擎 · 数据仓库构建脚本（湖仓分离架构）",
+        description="信用评级区域展业分析平台 · 数据仓库构建脚本（湖仓分离架构）",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 使用示例：
